@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perfume Live Bid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1 id="brand">Perfume Live Bid</h1>
+    <div class="sub">Live auctions · sobar bid, sobar profile, sob track kora</div>
+  </header>
+  <div id="demo" class="demo" hidden><b>DEMO MODE</b> — data shudhu tomar browser e ache. Real shared bidding er jonno <code>firebase-config.js</code> e Firebase config paste koro (README dekho).</div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-tab="live">🔴 Live <b id="c-live">0</b></button>
+    <button class="tab" data-tab="upcoming">Upcoming <b id="c-upcoming">0</b></button>
+    <button class="tab" data-tab="ended">Ended / Past <b id="c-ended">0</b></button>
+  </nav>
+
+  <main class="grid" id="grid"></main>
+</div>
+
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
